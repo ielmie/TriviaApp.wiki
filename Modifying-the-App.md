@@ -1,6 +1,6 @@
-([triviaQuestions.txt](https://github.com/ielmie/TriviaApp/blob/master/main/assets/triviaQuestions.txt))
-([Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java)) 
-([MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java))
+[triviaQuestions.txt](https://github.com/ielmie/TriviaApp/blob/master/main/assets/triviaQuestions.txt)
+[Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java)
+[MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java)
 
 CHANGING THE TITLE OF THE GAME:
 
@@ -37,7 +37,10 @@ Hawk
 
 **Step 2**
  
-In [Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java) 
+In [Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java), on line 22, you will find the following code:
+    final static int numberOfQuestions = 30;
+
+Which must be changed each time you add questions. Hint the number of questions is equal to the number of lines with text in them in the .txt file divided by 5
 
 
 CREATING YOUR OWN DATABANK OF QUESTIONS:
@@ -46,6 +49,15 @@ Create a new .txt file using a simple text editor
 
 CHANGING THE NUMBER OF QUESTIONS ASKED BY THE GAME:
 
+In [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 17, you will find the number of questions Asked integer:
+    int numberOfQuestionsAsked = 10;
+
+You can change it to anything you please so long as it's a whole number that is smaller than the total amount of questions in your triviaQuestions.txt file.
+
 
 FEATURES THAT CAN BE EASILY ADDED:
 
+Since, in [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 18, you will find the string representing the filename:
+       String fileName = "triviaQuestions.txt";
+
+You could create several files in various themes and add some sort of feature in [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java) for the user to select a theme.
