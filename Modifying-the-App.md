@@ -10,6 +10,7 @@ You can change it to anything you please so long as you surround your title with
 **ADDING MORE QUESTIONS:**
 
 **Step 1**
+
 Questions need to be added to the [triviaQuestions.txt](https://github.com/ielmie/TriviaApp/blob/master/main/assets/triviaQuestions.txt) file in the following format:
 
 Question?
