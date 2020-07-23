@@ -1,6 +1,10 @@
 **Test Case 1**
+
 Open the app then press the quit button.
-Result: the app closes
+
+Result: 
+
+the app closes
 
 **Test Case 2**
 
@@ -39,4 +43,5 @@ Result:
 the score page will show you your score and should display the message better luck next time.
 
 
-Video example of running the test cases: 
+_Video example of running the test cases: _
+
