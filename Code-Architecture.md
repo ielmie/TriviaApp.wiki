@@ -6,11 +6,16 @@ Files mentioned in the video in order of appearance:
 
 [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java)
 
-[Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java)
+[activity_question.xml](https://github.com/ielmie/TriviaApp/blob/master/main/res/layout/activity_question.xml)
 
+[Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java)
 
 [triviaQuestions.txt](https://github.com/ielmie/TriviaApp/blob/master/main/assets/triviaQuestions.txt)
 
+[activity_results.xml](https://github.com/ielmie/TriviaApp/blob/master/main/res/layout/activity_results.xml)
+
 [Results.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Results.java)
+
+[activity_score.xml](https://github.com/ielmie/TriviaApp/blob/master/main/res/layout/activity_score.xml)
 
 [Score.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Score.java)
