@@ -18,6 +18,7 @@ Questions need to be added to the [triviaQuestions.txt](https://github.com/ielmi
 Make sure you don't leave any blank lines between questions. Each question and answer must have its own line.
 
 Ex:
+
 ![](https://i.ibb.co/CKmwVf4/Question-Example2.png)
 
 **Step 2**
