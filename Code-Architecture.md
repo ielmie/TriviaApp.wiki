@@ -1,4 +1,4 @@
-Here is a **video walkthrough** of the code.
+Here is a [**video walkthrough**](https://www.youtube.com/watch?v=h9qnvoSIfaE) of the code.
 
 Files discussed in the video in order of appearance:
 
