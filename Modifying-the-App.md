@@ -24,14 +24,23 @@ Make sure you don't leave any blank lines between questions. Each question and a
 Ex:
 
 Which of the following is not an Ivy League University?
+
 MIT
+
 Harvard
+
 Yale
+
 Brown
+
 Which animal is on Ravenclaw's house crest?
+
 Eagle
+
 Raven
+
 Robin
+
 Hawk
 
 **Step 2**
