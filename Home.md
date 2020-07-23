@@ -15,7 +15,7 @@ The requirements of the system were to create a simple trivia app that would obe
 
 figure 1. This is the state diagram representing the system as described in the requirements above. It was generated using the [UmpleOnline](http://cruise.eecs.uottawa.ca/umpleonline/umple.php?model=2007228gpvzw3z) tool.
 
-The main files that are needed to modify the system are the Question file([triviaQuestions.txt](https://github.com/ielmie/TriviaApp/blob/master/main/assets/triviaQuestions.txt)), the code for the question activity([Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java)) and the code for the main activity([MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java))
+The main files that are needed to modify the system are the Question file ([triviaQuestions.txt](https://github.com/ielmie/TriviaApp/blob/master/main/assets/triviaQuestions.txt)), the code for the question activity ([Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java)) and the code for the main activity ([MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java)).
 
 CHANGING THE TITLE OF THE GAME:
 
