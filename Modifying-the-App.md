@@ -1,7 +1,3 @@
-[triviaQuestions.txt](https://github.com/ielmie/TriviaApp/blob/master/main/assets/triviaQuestions.txt)
-[Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java)
-[MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java)
-
 CHANGING THE TITLE OF THE GAME:
 
 In [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 16, you will find the title String:
