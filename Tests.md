@@ -41,7 +41,17 @@ Open the app, press the start button, play the game and this time try to get as 
 Result:
 
 the score page will show you your score and should display the message better luck next time.
+Continue to the next text case by pressing a new button
+
+**Test Case 6**
+
+Play another game
+
+Result:
+
+Shows that you can play two games in a row without shutting the app off in between and that the questions will not all be identical between games.
 
 
-_Video example of running the test cases: _
+[https://www.youtube.com/watch?v=dhI1PtAwJ3A&feature=youtu.be](Example Test Video)
+
 
