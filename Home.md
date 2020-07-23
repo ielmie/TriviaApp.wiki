@@ -20,18 +20,17 @@ figure 1. This is the state diagram representing the system as described in the 
 
 figure 2. This is a screenshot of the main menu simulated on a Pixel Android Virtual Machine
 
-![](https://i.ibb.co/0DJpyMG/Trivia-App-Question-Example.png)
+![](https://i.ibb.co/BtsH83w/Trivia-App-Question-Example2.png )
 
 figure 3. This is a screenshot of an example of the question page simulated on a Pixel Android Virtual Machine
 
+![](https://i.ibb.co/8YVY4YX/Trivia-App-Results-Incorrect-Example.png)
+
+figure 4.1 This is a screenshot of the results page when you select the wrong answer simulated on a Pixel Android Virtual Machine
+
 ![](https://i.ibb.co/4dkV7Lj/Results-Correct-Example.png)
 
-figure 4.1 This is a screenshot of the results page when you select the correct answer simulated on a Pixel Android Virtual Machine
-
-
-![](https://i.ibb.co/kM3hFWh/Results-Incorrect-Example.png)
-
-figure 4.2 This is a screenshot of the results page when you select the wrong answer simulated on a Pixel Android Virtual Machine
+figure 4.2 This is a screenshot of the results page when you select the correct answer simulated on a Pixel Android Virtual Machine
 
 
 ![](https://i.ibb.co/QrwmHcJ/Trivia-App-Score-Page-Congratulations.png)
