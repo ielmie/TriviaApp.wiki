@@ -1,13 +1,14 @@
 Welcome to the TriviaApp wiki!
 
 
-The requirements of the system were to create a simple trivia app that would obey the following cases:
+The system was created using the following requirements:
+
 1) A user opens the app and presses the quit button to exit gracefully.
 2) A user opens the app and presses the start button, they are then brought to the first question page.
 3) A user answers the question correctly and is brought to a results page that tells the user they were correct and has a continue button.
 4) A user answers the question incorrectly and is brought to a results page that tells the user they were incorrect and has a continue button.
 5) A user presses the continue button from the results page and is brought to another question.
-6) The user plays a total of 10 questions which are all unique from the other.
+6) The user plays a total of 10 questions which are all unique from the other and randomly selected from a pool of questions.
 7) Once the user has answered all 10 questions, pressing continue no longer brings them back to the question page, it instead brings them to the score page.
 8) The user arrives at the score page and sees their score out of 10 and a message either congratulating them or not as well as a continue button which, when pressed will return them to the main menu.
 
