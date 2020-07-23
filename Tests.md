@@ -1,3 +1,6 @@
+[Example Test Video](https://www.youtube.com/watch?v=dhI1PtAwJ3A&feature=youtu.be)
+
+
 **Test Case 1**
 
 Open the app then press the quit button.
@@ -50,8 +53,3 @@ Play another game
 Result:
 
 Shows that you can play two games in a row without shutting the app off in between and that the questions will not all be identical between games.
-
-
-[https://www.youtube.com/watch?v=dhI1PtAwJ3A&feature=youtu.be](Example Test Video)
-
-
