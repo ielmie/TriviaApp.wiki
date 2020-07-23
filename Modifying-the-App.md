@@ -2,7 +2,7 @@
 
 In [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 16, you will find the title String:
 
-  String title = "10 Question Quiz";
+   String title = "10 Question Quiz";
 
 You can change it to anything you please so long as you surround your title with double quotation marks ex: "My Quiz".
 
