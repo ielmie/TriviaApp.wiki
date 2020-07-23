@@ -1,6 +1,7 @@
 **CHANGING THE TITLE OF THE GAME:**
 
 In [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 16, you will find the title String:
+
   String title = "10 Question Quiz";
 
 You can change it to anything you please so long as you surround your title with double quotation marks ex: "My Quiz".
@@ -24,6 +25,7 @@ Ex:
 **Step 2**
  
 In [Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/Question.java), on line 22, you will find the following code:
+
     final static int numberOfQuestions = 30;
 
 This variable must be changed each time you add questions to reflect the new total number of Questions in the file. 
@@ -42,7 +44,8 @@ NOTE: Make sure the file has at least as many questions as the number of questio
 
 **CHANGING THE NUMBER OF QUESTIONS ASKED BY THE GAME:**
 
-In [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 17, you will find the number of questions Asked integer:
+In [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 17, you will find the number of questions asked integer:
+
     int numberOfQuestionsAsked = 10;
 
 You can change it to anything you please so long as it's a whole number that is smaller than the total amount of questions in your triviaQuestions.txt file.
@@ -52,6 +55,7 @@ You can change it to anything you please so long as it's a whole number that is 
 **FEATURES THAT CAN BE EASILY ADDED:**
 
 Since, in [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 18, you will find the string representing the filename:
+
        String fileName = "triviaQuestions.txt";
 
 You could create several files in various themes and add some sort of feature in [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java) for the user to select a theme.
