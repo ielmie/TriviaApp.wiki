@@ -1,11 +1,13 @@
-CHANGING THE TITLE OF THE GAME:
+**CHANGING THE TITLE OF THE GAME:**
 
 In [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 16, you will find the title String:
   String title = "10 Question Quiz";
 
 You can change it to anything you please so long as you surround your title with double quotation marks ex: "My Quiz".
 
-ADDING MORE QUESTIONS:
+
+
+**ADDING MORE QUESTIONS:**
 
 **Step 1**
 Questions need to be added to the [triviaQuestions.txt](https://github.com/ielmie/TriviaApp/blob/master/main/assets/triviaQuestions.txt) file in the following format:
@@ -39,7 +41,8 @@ In [Question.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com
 This variable must be changed each time you add questions to reflect the new total number of Questions in the file. 
 Hint: the number of questions is equal to the number of lines with text in them in the .txt file divided by 5
 
-CREATING YOUR OWN DATABANK OF QUESTIONS:
+
+**CREATING YOUR OWN DATABANK OF QUESTIONS:**
 
 Create a new .txt file and make sure it is encoded in UTF-8. Make sure to place it in the [assets folder](https://github.com/ielmie/TriviaApp/tree/master/main/assets).
 
@@ -47,7 +50,9 @@ Write multiple-choice questions following the format explained in step 1 of the 
 
 NOTE: Make sure the file has at least as many questions as the number of questions asked.
 
-CHANGING THE NUMBER OF QUESTIONS ASKED BY THE GAME:
+
+
+**CHANGING THE NUMBER OF QUESTIONS ASKED BY THE GAME:**
 
 In [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 17, you will find the number of questions Asked integer:
     int numberOfQuestionsAsked = 10;
@@ -55,7 +60,8 @@ In [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java
 You can change it to anything you please so long as it's a whole number that is smaller than the total amount of questions in your triviaQuestions.txt file.
 
 
-FEATURES THAT CAN BE EASILY ADDED:
+
+**FEATURES THAT CAN BE EASILY ADDED:**
 
 Since, in [MainActivity.java](https://github.com/ielmie/TriviaApp/blob/master/main/java/com/example/triviaapp/MainActivity.java), on line 18, you will find the string representing the filename:
        String fileName = "triviaQuestions.txt";
