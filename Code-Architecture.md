@@ -1,6 +1,6 @@
 Here is a **video walkthrough** of the code.
 
-Files mentioned in the video in order of appearance:
+Files discussed in the video in order of appearance:
 
 [activity_main.xml](https://github.com/ielmie/TriviaApp/blob/master/main/res/layout/activity_main.xml)
 
