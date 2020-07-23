@@ -34,7 +34,7 @@ Hint: the number of questions is equal to the number of lines with text in them 
 
 Create a new .txt file and make sure it is encoded in UTF-8. Make sure to place it in the [assets folder](https://github.com/ielmie/TriviaApp/tree/master/main/assets).
 
-Write multiple-choice questions following the format explained in step 1 of the section adding more questions.
+Write multiple-choice questions following the format explained in step 1 of the section ADDING MORE QUESTIONS.
 
 NOTE: Make sure the file has at least as many questions as the number of questions asked.
 
