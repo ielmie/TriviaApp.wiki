@@ -13,35 +13,12 @@ You can change it to anything you please so long as you surround your title with
 
 Questions need to be added to the [triviaQuestions.txt](https://github.com/ielmie/TriviaApp/blob/master/main/assets/triviaQuestions.txt) file in the following format:
 
-Question?
-Correct Answer
-Incorrect Answer 1
-Incorrect Answer 2
-Incorrect Answer 3
+![](https://i.ibb.co/QJtZWvV/Question-Example1.png)
 
 Make sure you don't leave any blank lines between questions. Each question and answer must have its own line.
 
 Ex:
-
-Which of the following is not an Ivy League University?
-
-MIT
-
-Harvard
-
-Yale
-
-Brown
-
-Which animal is on Ravenclaw's house crest?
-
-Eagle
-
-Raven
-
-Robin
-
-Hawk
+![](https://i.ibb.co/CKmwVf4/Question-Example2.png)
 
 **Step 2**
  
