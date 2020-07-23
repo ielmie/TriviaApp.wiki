@@ -17,6 +17,7 @@ The system was created using the following requirements:
 figure 1. This is the state diagram representing the system as described in the requirements above. It was generated using the [UmpleOnline](http://cruise.eecs.uottawa.ca/umpleonline/umple.php?model=2007228gpvzw3z) tool.
 
 
+
 figure 2. This is a screenshot of the main menu simulated on a Pixel Android Virtual Machine
 
 figure 3. This is a screenshot of an example of the question page simulated on a Pixel Android Virtual Machine
@@ -30,3 +31,11 @@ figure 4.1 This is a screenshot of the results page when you select the correct 
 ![](https://i.ibb.co/kM3hFWh/Results-Incorrect-Example.png)
 
 figure 4.2 This is a screenshot of the results page when you select the wrong answer simulated on a Pixel Android Virtual Machine
+
+
+![](https://i.ibb.co/QrwmHcJ/Trivia-App-Score-Page-Congratulations.png)
+figure 5.1 This is a screenshot of the results page when you get more than half of the questions correct simulated on a Pixel Android Virtual Machine
+
+
+![]( https://i.ibb.co/sH98w5c/Trivia-App-Score-Page-Better-Luck.png https://i.ibb.co/t2NbP36/Trivia-App-Main.png)
+figure 5.1 This is a screenshot of the results page when you get less than half of the questions correct simulated on a Pixel Android Virtual Machine
